@@ -4,7 +4,14 @@ Welcome to the Silents-Mechanisms wiki!
 
 If you need information on creating recipes, you can find a detailed outline of the JSON format and a full example on the page for each block.
 
+### Machines
+
 - [Alloy Smelter](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Alloy-Smelter)
 - [Compressor](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Compressor)
 - [Crusher](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Crusher)
 - [Electric Furnace](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Electric-Furnace)
+- [Refinery](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Refinery)
+
+### Energy and Generators
+
+- [Coal Generator](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Coal-Generator)
