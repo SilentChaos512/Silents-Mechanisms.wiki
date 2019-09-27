@@ -15,3 +15,7 @@ If you need information on creating recipes, you can find a detailed outline of 
 ### Energy and Generators
 
 - [Coal Generator](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Coal-Generator)
+
+### Others
+
+- [Ores](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Ores)
