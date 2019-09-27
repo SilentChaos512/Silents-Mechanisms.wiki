@@ -1,0 +1,15 @@
+## Where To Find Ores
+
+Ores spawn in all overworld biomes. The default min/max height (Y-levels) of ores are listed here. Note that these values can be changed in the config file, so they may vary depending on your mod pack!
+
+### Heights
+
+- **Copper**: 40 ~ 90
+- **Tin**: 20 ~ 80
+- **Silver**: 0 ~ 40
+- **Lead**: 0 ~ 30
+- **Nickel**: 0 ~ 24
+- **Zinc**: 20 ~ 60
+- **Bismuth**: 16 ~ 64
+- **Bauxite** (aluminum): 15 ~ 50
+- **Uranium**: 0 ~ 18
