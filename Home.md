@@ -10,6 +10,7 @@ If you need information on creating recipes, you can find a detailed outline of 
 - [Compressor](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Compressor)
 - [Crusher](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Crusher)
 - [Electric Furnace](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Electric-Furnace)
+- [Mixer](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Mixer)
 - [Refinery](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Refinery)
 
 ### Energy and Generators
