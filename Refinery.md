@@ -4,15 +4,15 @@ Refinery recipes process a full bucket (1000 mB) of feedstock (input fluid) at o
 
 # Recipes
 
-Recipes can be added with data packs. Unlike item-based recipes, these are not "true" recipes, and are not placed in the recipes folder. Refining recipes should be placed in `data/*/silents_mechanisms_refinement/` (where `*` is the namespace of your data pack). There is no recipe type property.
+Recipes can be added with data packs. These go in the recipes folder, same as item-based recipes. The recipe type is `silents_mechanisms:refining`. The format is detailed below. Ingredients support specific fluids or fluid tags.
 
 ## Format
 
 - `process_time` - The time (in ticks) required to process one bucket of feedstock
-- `input` - The input ingredient. Similar to vanilla recipes ingredients, this can contain either `fluid` for a specific fluid ID, or `tag` to match fluids in a tag.
+- `ingredient` - The input ingredient. Similar to vanilla recipes ingredients, this can contain either `fluid` for a specific fluid ID, or `tag` to match fluids in a tag.
   - `fluid` - The fluid ID (examples: `minecraft:water`, `silents_mechanisms:oil`, etc)
   - `tag` - A fluid tag (examples: `forge:oil`, etc)
-- `outputs` - List of outputs. Can contain up to four elements. Each element is an object that contains the fluid ID and amount (in millibuckets, or mB)
+- `results` - List of outputs. Can contain up to four elements. Each element is an object that contains the fluid ID and amount (in millibuckets, or mB)
   - `(objects)`
     - `fluid` - The fluid ID (examples: `minecraft:water`, `silents_mechanisms:oil`, etc)
     - `amount` - Amount of fluid (in mB) produced per bucket of feedstock
@@ -22,10 +22,10 @@ Recipes can be added with data packs. Unlike item-based recipes, these are not "
 ```json
 {
     "process_time": 600,
-    "input": {
+    "ingredient": {
         "tag": "forge:oil"
     },
-    "outputs": [
+    "results": [
         {
             "fluid": "silents_mechanisms:diesel",
             "amount": 1000
