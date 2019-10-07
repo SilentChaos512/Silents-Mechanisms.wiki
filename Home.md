@@ -12,6 +12,7 @@ If you need information on creating recipes, you can find a detailed outline of 
 - [Electric Furnace](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Electric-Furnace)
 - [Mixer](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Mixer)
 - [Refinery](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Refinery)
+- [Solidifier](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Solidifier)
 
 ### Energy and Generators
 
