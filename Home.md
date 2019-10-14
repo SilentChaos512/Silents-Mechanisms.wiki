@@ -22,3 +22,7 @@ If you need information on creating recipes, you can find a detailed outline of 
 ### Others
 
 - [Ores](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Ores)
+
+## Mod Compatibility
+
+- [CC: Tweaked (ComputerCraft)](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/CC:-Tweaked-(ComputerCraft)-Compatibility)
