@@ -17,6 +17,7 @@ If you need information on creating recipes, you can find a detailed outline of 
 ### Energy and Generators
 
 - [Coal Generator](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Coal-Generator)
+- [Diesel Generator](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Diesel-Generator)
 - [Lava Generator](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Lava-Generator)
 
 ### Others
