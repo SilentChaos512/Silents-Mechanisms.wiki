@@ -9,6 +9,7 @@ If you need information on creating recipes, you can find a detailed outline of 
 - [Alloy Smelter](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Alloy-Smelter)
 - [Compressor](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Compressor)
 - [Crusher](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Crusher)
+- [Drying Rack](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Drying-Rack)
 - [Electric Furnace](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Electric-Furnace)
 - [Mixer](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Mixer)
 - [Refinery](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/Refinery)
