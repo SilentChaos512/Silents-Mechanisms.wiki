@@ -1,5 +1,5 @@
 ## Quick Facts
-- Generates **100 FE/t**, 500 kFE per bucket
+- Generates **100 FE/t**, 500K FE per bucket
 - Accepts any fluid tagged as `forge:lava`
 
 ## Details
