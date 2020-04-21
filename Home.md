@@ -28,3 +28,4 @@ If you need information on creating recipes, you can find a detailed outline of 
 ## Mod Compatibility
 
 - [CC: Tweaked (ComputerCraft)](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/CC:-Tweaked-(ComputerCraft)-Compatibility)
+- [CraftTweaker](https://github.com/SilentChaos512/Silents-Mechanisms/wiki/CraftTweaker-Compatibility) - Can be used to remove recipes
