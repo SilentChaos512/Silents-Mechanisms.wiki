@@ -7,7 +7,8 @@ Recipes can be added with data packs. The files can be anywhere in `data/*/recip
 ## Format
 
 * `process_time` - The time (in ticks) required to process one input item. Energy used per tick is constant, so this also affects the total energy consumed.
-* `ingredient` - The item which is compressed. Same as with vanilla recipe ingredients, this can be an item or a tag.
+* `ingredient`
+    * `value` - The ingredient. Can be an item, tag, array of items/tags, etc
     * `count` - The number of items consumed to produce one result
 * `result` - The recipe result
 
@@ -18,7 +19,9 @@ Recipes can be added with data packs. The files can be anywhere in `data/*/recip
     "type": "silents_mechanisms:compressing",
     "process_time": 800,
     "ingredient": {
-        "tag": "forge:storage_blocks/coal",
+        "value": {
+            "tag": "forge:storage_blocks/coal"
+        },
         "count": 16
     },
     "result": {
